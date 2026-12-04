@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tengku Muhammad Syabil — Game Developer &amp; Sound Designer</title>
+  <meta name="description" content="Portfolio of Tengku Muhammad Syabil: Game Developer & Sound Designer specializing in Godot 4, REAPER, FMOD Studio, and 2D/3D asset production.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#games">Games</a>
+        <a href="#audio">Audio Reel</a>
+        <a href="#modeling">3D Modeling</a>
+        <a href="#art">2D Art</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Tengku Muhammad Syabil</h1>
+          <p class="hero-subtitle">Game Developer &amp; Sound Designer</p>
+          <p class="hero-bio">
+            Diploma in Game Design and Animation student at MSU specializing in gameplay programming, interactive sound design, and 2D/3D asset production. Experienced in rapid prototyping and shipping award-winning titles under strict game jam deadlines using Godot 4 and REAPER. Available for Semester 6 Game Development or Audio Design internships starting March 2027.
+          </p>
+        </div>
+        <div class="hero-media">
+          <div class="portrait-frame">
+            <img src="assets/profile.jpg" alt="Tengku Muhammad Syabil" class="portrait">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Game Projects</h2>
+          <span class="mono muted">Reverse Chronological &bull; Godot 4</span>
+        </div>
+        <div id="project-grid" class="project-grid"></div>
+      </div>
+    </section>
+
+    <section id="audio" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Interactive Sound Design &amp; Audio Reel</h2>
+          <div class="reel-switcher" role="group" aria-label="Switch showcase video">
+            <button type="button" class="btn btn-sm is-active" data-src="assets/sound-showcase-2.mp4">Main Reel (0:30)</button>
+            <button type="button" class="btn btn-sm" data-src="assets/sound-showcase-1.mp4">Combat Redesign (0:13)</button>
+          </div>
+        </div>
+
+        <div class="reel-card">
+          <div class="reel-header">
+            <h3>Sound Design Showcase</h3>
+            <span class="mono muted">REAPER &bull; FMOD Studio &bull; Godot 4</span>
+          </div>
+          <div class="video-wrap">
+            <video id="reel-video" controls preload="metadata" playsinline>
+              <source src="assets/sound-showcase-2.mp4" type="video/mp4">
+              Your browser does not support HTML5 video.
+            </video>
+          </div>
+          <ul class="reel-breakdown">
+            <li><span class="time-tag">0:00 &ndash; 0:20</span> Stylized Anime &amp; Sci-Fi Combat Sound Redesign (built from scratch in REAPER).</li>
+            <li><span class="time-tag">0:20 &ndash; 1:00</span> Live Godot 4 &amp; FMOD Studio Gameplay Capture (dynamic audio triggers, pitch randomization, and spatial attenuation).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="modeling" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>3D Modeling</h2>
+          <span class="mono muted">Blender &bull; Low-Poly &amp; Stylized</span>
+        </div>
+        <div class="art-grid-3">
+          <article class="art-card">
+            <img src="assets/3d-1.jpg" alt="Low-Poly Rocket Launch in Blender" loading="lazy" class="art-media">
+            <div class="art-body">
+              <h3>Low-Poly Rocket Launch</h3>
+              <p>Low-poly Blender diorama with stylized exhaust smoke and faceted shading.</p>
+            </div>
+          </article>
+
+          <article class="art-card">
+            <img src="assets/3d-2.jpg" alt="Stylized Meadow Scene in Blender" loading="lazy" class="art-media">
+            <div class="art-body">
+              <h3>Stylized Meadow Scene</h3>
+              <p>Painterly Ghibli-inspired 3D environment with stylized foliage and cloud shader.</p>
+            </div>
+          </article>
+
+          <article class="art-card">
+            <img src="assets/3d-3.jpg" alt="Isometric Temple Diorama in Blender" loading="lazy" class="art-media">
+            <div class="art-body">
+              <h3>Isometric Temple Diorama</h3>
+              <p>Low-poly architectural diorama with tiled roofs, lanterns, and modular courtyard.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="art" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>2D Art &amp; Illustration</h2>
+          <span class="mono muted">Character Art &amp; Sketches</span>
+        </div>
+        <div class="art-grid">
+          <article class="art-card">
+            <img src="assets/drawing-1.jpg" alt="Original Character Portrait" loading="lazy" class="art-media-contain">
+            <div class="art-body">
+              <h3>Original Character Portrait</h3>
+              <p>2D character illustration and cel shading.</p>
+            </div>
+          </article>
+
+          <article class="art-card">
+            <img src="assets/drawing-2.jpg" alt="2D Character Sketch" loading="lazy" class="art-media-contain">
+            <div class="art-body">
+              <h3>2D Character Sketch</h3>
+              <p>2D character illustration and lineart.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="section-head">
+        <h2>Skills, Education &amp; Contact</h2>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-card">
+          <h3>Engine &amp; Programming</h3>
+          <p>Godot 4 (GDScript), Gameplay Prototyping, State Machines &amp; AI</p>
+        </div>
+        <div class="stack-card">
+          <h3>Audio Design</h3>
+          <p>REAPER, FMOD Studio, Interactive Audio Implementation, Combat &amp; Spatial SFX</p>
+        </div>
+        <div class="stack-card">
+          <h3>3D &amp; Motion</h3>
+          <p>Blender (Low-Poly 3D), Adobe Animate, After Effects</p>
+        </div>
+        <div class="stack-card">
+          <h3>2D &amp; UI Production</h3>
+          <p>Adobe Photoshop, Adobe Illustrator, Game UI &amp; Asset Design</p>
+        </div>
+      </div>
+
+      <div class="education-card">
+        <div>
+          <span class="mono muted">Education</span>
+          <h3>Diploma in Game Design and Animation &mdash; Management and Science University (MSU), Shah Alam</h3>
+        </div>
+        <span class="award-badge">Dean&rsquo;s List, Semester 3</span>
+      </div>
+
+      <div class="contact-bar">
+        <div class="contact-item">
+          <span class="mono muted">Email</span>
+          <div class="email-row">
+            <a href="mailto:fanceart.10@gmail.com">fanceart.10@gmail.com</a>
+            <button type="button" id="copy-email-btn" class="btn btn-sm">Copy Email</button>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="mono muted">Phone</span>
+          <a href="tel:+601164092754">011-6409 2754</a>
+        </div>
+        <div class="contact-item">
+          <span class="mono muted">Portfolio / Socials</span>
+          <a href="https://linktr.ee/fanceart10" target="_blank" rel="noopener noreferrer">linktr.ee/fanceart10</a>
+        </div>
+        <div class="contact-item">
+          <span class="mono muted">Location</span>
+          <span>Shah Alam, Selangor (Open to remote or Klang Valley studio internships starting March 2027)</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="mono muted">&copy; 2026 Tengku Muhammad Syabil</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
