@@ -8,7 +8,7 @@ const PROJECTS = [
     description: "First-person 3D time-echo stealth puzzle game built in Godot 4.",
     highlight: "Engineered recorded temporal clone replay mechanics, stealth detection logic, and spatial audio cues.",
     tech: ["Godot 4", "GDScript", "REAPER"],
-    image: ""
+    image: "assets/game-aftensoul.jpg"
   },
   {
     id: "parcelgeist",
@@ -19,7 +19,7 @@ const PROJECTS = [
     description: "Comedy-horror puzzle-stealth game set in an afterlife post office.",
     highlight: "Led team to ship an Xsolla-recognized title; engineered object-possession mechanics, AI detection states, and core gameplay loops.",
     tech: ["Godot 4", "GDScript", "Team Lead"],
-    image: ""
+    image: "assets/game-parcelgeist.jpg"
   },
   {
     id: "harmonfall",
@@ -30,7 +30,7 @@ const PROJECTS = [
     description: "First-person 3D musical-magic action prototype built from scratch under jam deadlines.",
     highlight: "Built responsive combat mechanics, adaptive combat SFX, and real-time pitch/volume audio modulation.",
     tech: ["Godot 4", "GDScript", "REAPER"],
-    image: ""
+    image: "assets/game-harmonfall.jpg"
   },
   {
     id: "veilbound",
@@ -41,6 +41,6 @@ const PROJECTS = [
     description: "2D dual-world puzzle-platformer shifting between the Living World and Spirit World to recover lost memories.",
     highlight: "Solo-developed world-shifting mechanics, custom 2D assets, and original combat sound redesigns with in-engine audio implementation.",
     tech: ["Godot 4", "GDScript", "2D Art", "Sound Design"],
-    image: "assets/project-4.png"
+    image: "assets/game-veilbound.jpg"
   }
 ];
