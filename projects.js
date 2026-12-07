@@ -45,7 +45,9 @@ const PROJECTS = [
     description: "First-person 3D musical-magic action prototype built from scratch under jam deadlines.",
     highlight: "Built responsive combat mechanics, adaptive combat SFX, and real-time pitch/volume audio modulation.",
     tech: ["Godot 4", "GDScript", "REAPER"],
-    image: "assets/game-harmonfall.jpg"
+    image: "assets/game-harmonfall.jpg",
+    playUrl: "https://www.gamepix.com/jams/xsolla-game-jam-7-nov/play/0LMA71",
+    playLabel: "Play on GamePix"
   },
   {
     id: "veilbound",
