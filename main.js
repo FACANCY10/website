@@ -36,3 +36,21 @@ copyBtn.addEventListener("click", async () => {
   copyBtn.textContent = "Copied!";
   setTimeout(() => { copyBtn.textContent = "Copy Email"; }, 1800);
 });
+
+const lightbox = document.getElementById("art-lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const lightboxTitle = document.getElementById("lightbox-title");
+
+document.querySelectorAll(".art-card").forEach((card) => {
+  card.addEventListener("click", () => {
+    const img = card.querySelector("img");
+    if (!img) return;
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+    lightboxTitle.textContent = card.querySelector("h3").textContent;
+    lightbox.showModal();
+  });
+});
+
+document.getElementById("lightbox-close").addEventListener("click", () => lightbox.close());
+lightbox.addEventListener("click", (e) => { if (e.target === lightbox) lightbox.close(); });
