@@ -58,6 +58,8 @@ const PROJECTS = [
     description: "2D dual-world puzzle-platformer shifting between the Living World and Spirit World to recover lost memories.",
     highlight: "Solo-developed world-shifting mechanics, custom 2D assets, and original combat sound redesigns with in-engine audio implementation.",
     tech: ["Godot 4", "GDScript", "2D Art", "Sound Design"],
-    image: "assets/game-veilbound.jpg"
+    image: "assets/game-veilbound.jpg",
+    playUrl: "https://facancy10.itch.io/veilbound",
+    playLabel: "Play on itch.io"
   }
 ];
