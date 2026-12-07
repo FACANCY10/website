@@ -21,7 +21,9 @@ const PROJECTS = [
     description: "First-person 3D time-echo stealth puzzle game built in Godot 4.",
     highlight: "Engineered recorded temporal clone replay mechanics, stealth detection logic, and spatial audio cues.",
     tech: ["Godot 4", "GDScript", "REAPER"],
-    image: "assets/game-aftensoul.jpg"
+    image: "assets/game-aftensoul.jpg",
+    playUrl: "https://studio-green.itch.io/aften-soul",
+    playLabel: "Play on itch.io"
   },
   {
     id: "parcelgeist",
