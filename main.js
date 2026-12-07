@@ -1,10 +1,12 @@
 const projectGrid = document.getElementById("project-grid");
 
 projectGrid.innerHTML = PROJECTS.map((p) => `
-  <article class="project-card">
-    ${p.image
-      ? `<img src="${p.image}" alt="${p.title} gameplay preview" loading="lazy" class="project-thumb">`
-      : `<div class="project-placeholder"><strong>${p.title}</strong><span class="mono muted">${p.tech.join(" · ")}</span></div>`}
+  <article class="project-card" data-id="${p.id}">
+    <div class="project-media">
+      ${p.image
+        ? `<img src="${p.image}" alt="${p.title} gameplay preview" loading="lazy" class="project-thumb">`
+        : `<div class="project-placeholder"><strong>${p.title}</strong><span class="mono muted">${p.tech.join(" · ")}</span></div>`}
+    </div>
     <div class="project-body">
       ${p.isAward ? `<span class="award-badge">${p.tag}</span>` : `<span class="project-tag">${p.tag}</span>`}
       <h3>${p.title}</h3>
@@ -14,11 +16,37 @@ projectGrid.innerHTML = PROJECTS.map((p) => `
       <ul class="tag-list">${p.tech.map((t) => `<li>${t}</li>`).join("")}</ul>
       <div class="project-actions">
         <a href="${p.playUrl || "https://linktr.ee/fanceart10"}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">${p.playLabel || "Play on itch.io"}</a>
-        <a href="#audio" class="btn btn-sm">Watch Gameplay</a>
+        ${p.video ? `<button type="button" class="btn btn-sm watch-btn" data-id="${p.id}">Watch Gameplay</button>` : ""}
       </div>
     </div>
   </article>
 `).join("");
+
+const restoreThumb = (card, p) => {
+  card.querySelector(".project-media").innerHTML = `<img src="${p.image}" alt="${p.title} gameplay preview" loading="lazy" class="project-thumb">`;
+  const b = card.querySelector(".watch-btn");
+  if (b) { b.textContent = "Watch Gameplay"; b.classList.remove("is-active"); }
+};
+
+projectGrid.addEventListener("click", (e) => {
+  const btn = e.target.closest(".watch-btn");
+  if (!btn) return;
+  const p = PROJECTS.find((item) => item.id === btn.dataset.id);
+  const card = btn.closest(".project-card");
+  const media = card.querySelector(".project-media");
+  if (media.querySelector("video")) {
+    restoreThumb(card, p);
+    return;
+  }
+  projectGrid.querySelectorAll(".project-card").forEach((other) => {
+    if (other !== card && other.querySelector("video")) {
+      restoreThumb(other, PROJECTS.find((item) => item.id === other.dataset.id));
+    }
+  });
+  media.innerHTML = `<video class="project-video" controls autoplay playsinline><source src="${p.video}" type="video/mp4"></video>`;
+  btn.textContent = "Show Thumbnail";
+  btn.classList.add("is-active");
+});
 
 const reelVideo = document.getElementById("reel-video");
 document.querySelectorAll(".reel-switcher .btn").forEach((btn) => {

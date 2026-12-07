@@ -135,12 +135,26 @@ img, video { display: block; max-width: 100%; }
   flex-direction: column;
 }
 
-.project-thumb {
+.project-media {
   width: 100%;
   aspect-ratio: 16 / 9;
+  background-color: #000;
+  border-bottom: var(--border);
+  overflow: hidden;
+}
+
+.project-thumb {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   background-color: var(--bg-elevated);
-  border-bottom: var(--border);
+}
+
+.project-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .project-placeholder {

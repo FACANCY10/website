@@ -10,7 +10,8 @@ const PROJECTS = [
     tech: ["Godot 4", "GDScript", "REAPER", "WebGL"],
     image: "assets/game-stratum.jpg",
     playUrl: "https://www.gamepix.com/jams/xsolla-game-lucky-8-jam/play/TS9TMA",
-    playLabel: "Play on GamePix"
+    playLabel: "Play on GamePix",
+    video: "assets/video-stratum.mp4"
   },
   {
     id: "aftensoul",
@@ -23,7 +24,8 @@ const PROJECTS = [
     tech: ["Godot 4", "GDScript", "REAPER"],
     image: "assets/game-aftensoul.jpg",
     playUrl: "https://studio-green.itch.io/aften-soul",
-    playLabel: "Play on itch.io"
+    playLabel: "Play on itch.io",
+    video: ""
   },
   {
     id: "parcelgeist",
@@ -36,7 +38,8 @@ const PROJECTS = [
     tech: ["Godot 4", "GDScript", "Team Lead"],
     image: "assets/game-parcelgeist.jpg",
     playUrl: "https://www.gamepix.com/jams/xsolla-game-jam-31-oct/play/2LL975",
-    playLabel: "Play on GamePix"
+    playLabel: "Play on GamePix",
+    video: "assets/video-parcelgeist.mp4"
   },
   {
     id: "harmonfall",
@@ -49,7 +52,8 @@ const PROJECTS = [
     tech: ["Godot 4", "GDScript", "REAPER"],
     image: "assets/game-harmonfall.jpg",
     playUrl: "https://www.gamepix.com/jams/xsolla-game-jam-7-nov/play/0LMA71",
-    playLabel: "Play on GamePix"
+    playLabel: "Play on GamePix",
+    video: "assets/video-harmonfall.mp4"
   },
   {
     id: "veilbound",
@@ -62,6 +66,7 @@ const PROJECTS = [
     tech: ["Godot 4", "GDScript", "2D Art", "Sound Design"],
     image: "assets/game-veilbound.jpg",
     playUrl: "https://facancy10.itch.io/veilbound",
-    playLabel: "Play on itch.io"
+    playLabel: "Play on itch.io",
+    video: "assets/video-veilbound.mp4"
   }
 ];
