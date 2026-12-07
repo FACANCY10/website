@@ -32,7 +32,9 @@ const PROJECTS = [
     description: "Comedy-horror puzzle-stealth game set in an afterlife post office.",
     highlight: "Led team to ship an Xsolla-recognized title; engineered object-possession mechanics, AI detection states, and core gameplay loops.",
     tech: ["Godot 4", "GDScript", "Team Lead"],
-    image: "assets/game-parcelgeist.jpg"
+    image: "assets/game-parcelgeist.jpg",
+    playUrl: "https://www.gamepix.com/jams/xsolla-game-jam-31-oct/play/2LL975",
+    playLabel: "Play on GamePix"
   },
   {
     id: "harmonfall",
