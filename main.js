@@ -13,7 +13,7 @@ projectGrid.innerHTML = PROJECTS.map((p) => `
       <ul class="project-highlight"><li>${p.highlight}</li></ul>
       <ul class="tag-list">${p.tech.map((t) => `<li>${t}</li>`).join("")}</ul>
       <div class="project-actions">
-        <a href="https://linktr.ee/fanceart10" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Play on itch.io</a>
+        <a href="${p.playUrl || "https://linktr.ee/fanceart10"}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">${p.playLabel || "Play on itch.io"}</a>
         <a href="#audio" class="btn btn-sm">Watch Gameplay</a>
       </div>
     </div>

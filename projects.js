@@ -1,5 +1,18 @@
 const PROJECTS = [
   {
+    id: "stratum",
+    title: "STRATUM",
+    tag: "Dec 2026 | Xsolla Game Lucky 8 Jam",
+    isAward: false,
+    role: "Solo Gameplay & Audio Developer",
+    description: "Atmospheric 3D cloud-sea ascent game built in Godot 4.",
+    highlight: "Built 3D traversal mechanics, cloud-sea environment atmosphere, and spatial sound design for web play on GamePix.",
+    tech: ["Godot 4", "GDScript", "REAPER", "WebGL"],
+    image: "assets/game-stratum.jpg",
+    playUrl: "https://www.gamepix.com/jams/xsolla-game-lucky-8-jam/play/TS9TMA",
+    playLabel: "Play on GamePix"
+  },
+  {
     id: "aftensoul",
     title: "AFTENSOUL",
     tag: "Dec 2026 | Xsolla Game Jam",
